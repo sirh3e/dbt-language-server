@@ -64,7 +64,7 @@ tree-sitter-yaml = "0.7"   # YAML property files, for dbt.highlight
 ast-grep-core = "0.51"   # structural search over tree-sitter-dbt (dbt.astGrep)
 ast-grep-config = "0.51"
 # Jinja over SQL; its own repository so others can use it without this server
-tree-sitter-dbt = { git = "https://github.com/sirh3e/tree-sitter-dbt", rev = "ca6ce2d5dec7a8958f2a160637bd2bafa1fcfb98" }
+tree-sitter-dbt = { git = "https://github.com/sirh3e/tree-sitter-dbt", rev = "3d5ae1720a97270b41f3a77e054221683c905f42" }
 
 # observability (05 §6.3)
 tracing = "0.1"

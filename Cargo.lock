@@ -3219,7 +3219,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.4.3",
+ "getrandom 0.3.4",
  "once_cell",
  "rustix",
  "windows-sys 0.61.2",
@@ -3581,7 +3581,7 @@ dependencies = [
 [[package]]
 name = "tree-sitter-dbt"
 version = "0.1.0"
-source = "git+https://github.com/sirh3e/tree-sitter-dbt?rev=ca6ce2d5dec7a8958f2a160637bd2bafa1fcfb98#ca6ce2d5dec7a8958f2a160637bd2bafa1fcfb98"
+source = "git+https://github.com/sirh3e/tree-sitter-dbt?rev=3d5ae1720a97270b41f3a77e054221683c905f42#3d5ae1720a97270b41f3a77e054221683c905f42"
 dependencies = [
  "cc",
  "tree-sitter-language",
